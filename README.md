@@ -9,8 +9,8 @@
 
 
 <p align="center">
-  <a href="https://luooru.straw.page/">s</a>traw　<img width="250" height="20" alt="image" src=https://files.catbox.moe/9hmngu.gif?v=05d33f91 />
-　<a href="https://luooru.atabook.org/">a</a>ta
+  <a href="https://luooru.atabook.org/">a</a>ta　<img width="250" height="20" alt="image" src=https://files.catbox.moe/9hmngu.gif?v=05d33f91 />
+　<a href="https://https://luooru.straw.page/">s</a>traw
   </p>
   <p align="center">
   </p>
